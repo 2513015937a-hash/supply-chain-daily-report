@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大宗原材料行情简报 · 2026-12-14 晚报</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    max-width: 1100px; margin: 0 auto; padding: 32px 24px 80px;
+    background: #f6f7f9; color: #1f2328; line-height: 1.7;
+  }
+  .header { border-bottom: 2px solid #1f2328; padding-bottom: 16px; margin-bottom: 24px; }
+  .header h1 { margin: 0 0 6px; font-size: 22px; font-weight: 600; }
+  .meta { color: #6e7781; font-size: 13px; }
+  .meta span { margin-right: 16px; }
+  .meta .ed { color: #1f2328; font-weight: 600; }
+  .verify { margin-top: 8px; padding: 8px 12px; background: #fff;
+            border-left: 3px solid #0969da; font-size: 12px; color: #57606a; }
+
+  h2 { font-size: 17px; font-weight: 600; margin: 32px 0 12px;
+       padding-left: 10px; border-left: 4px solid #1f2328; }
+
+  /* 行文内联链接：正文中直接点击机构名/报道名即可溯源 */
+  .overview a, .focus-item a, .advice a, td a {
+    color: #0969da; text-decoration: none;
+    border-bottom: 1px dotted #b6bac1;
+  }
+  .overview a:hover, .focus-item a:hover, .advice a:hover, td a:hover {
+    color: #0550ae; border-bottom-color: #0969da;
+  }
+
+  .overview p { margin: 0 0 12px; text-indent: 2em; }
+
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: #fff;
+          font-size: 13px; }
+  th { background: #1f2328; color: #fff; padding: 10px 8px;
+       text-align: left; font-weight: 500; white-space: nowrap; }
+  td { padding: 10px 8px; border-bottom: 1px solid #eaecef;
+       vertical-align: top; }
+  td.cat { font-weight: 600; background: #f6f7f9; white-space: nowrap; }
+  td.none { color: #b6bac1; text-align: center; }
+  .trend-up   { color: #cf222e; font-weight: 600; white-space: nowrap; }
+  .trend-down { color: #1a7f37; font-weight: 600; white-space: nowrap; }
+  .trend-flat { color: #6e7781; font-weight: 600; white-space: nowrap; }
+
+  .focus-item { background: #fff; border: 1px solid #d0d7de;
+                border-radius: 6px; padding: 14px 18px; margin: 12px 0; }
+  .focus-item h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+  .focus-item p { margin: 0; text-indent: 2em; }
+
+  .advice { background: #fff; border-left: 4px solid #1f2328;
+            padding: 14px 18px; margin: 12px 0; }
+  .advice ul { margin: 0; padding-left: 20px; }
+  .advice li { margin: 6px 0; }
+
+  details.news-list { background: #fff; border: 1px solid #d0d7de;
+               border-radius: 6px; padding: 10px 16px; margin: 10px 0; }
+  details.news-list summary { cursor: pointer; font-weight: 600;
+               font-size: 14px; color: #1f2328; padding: 4px 0;
+               display: flex; align-items: center; justify-content: space-between;
+               user-select: none; list-style: none; }
+  details.news-list summary::-webkit-details-marker { display: none; }
+  details.news-list summary::after { content: '＋ 展开'; color: #6e7781;
+               font-weight: 400; font-size: 12px; white-space: nowrap; }
+  details.news-list[open] summary::after { content: '－ 收起'; }
+  details.news-list[open] summary { border-bottom: 1px solid #eaecef;
+               margin-bottom: 8px; padding-bottom: 8px; }
+  details.news-list h3 { margin: 0 0 8px; font-size: 14px; font-weight: 600;
+                  color: #1f2328; }
+  .news-list ul { margin: 0; padding-left: 20px; }
+  .news-list li { margin: 6px 0; font-size: 13px; }
+  .news-list a { color: #0969da; text-decoration: none;
+                 border-bottom: 1px dotted #b6bac1; }
+  .news-list a:hover { color: #0550ae; border-bottom-color: #0969da; }
+  .news-list .cnt { color: #6e7781; font-weight: 400; font-size: 12px; }
+  .news-list .note { color: #6e7781; font-size: 12px; margin-left: 6px; }
+  .news-list .note-summary { display: block; margin: 4px 0 4px 16px; padding: 4px 8px; background: #f6f8fa; border-left: 3px solid #0969da; color: #24292f; font-size: 13px; line-height: 1.55; }
+
+  /* 信号判定：跨品类矛盾信号的结构化梳理 */
+  .sig-intro { color: #6e7781; font-size: 12px; margin: 0 0 10px; }
+  .signal { background: #fff; border: 1px solid #d0d7de;
+            border-radius: 6px; padding: 12px 18px; margin: 10px 0; }
+  .signal .sig-head { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+  .sig-tag { font-size: 11px; font-weight: 500; padding: 1px 7px;
+             border-radius: 3px; margin-right: 6px; white-space: nowrap; }
+  .tag-wait { background: #fff8c5; color: #7d4e00; border: 1px solid #e3c000; }
+  .tag-set  { background: #dafbe1; color: #0f5323; border: 1px solid #7fd18f; }
+  .signal p { margin: 0 0 6px; font-size: 13px; text-indent: 0; }
+  .signal p:last-child { margin-bottom: 0; }
+  .signal .lbl { color: #6e7781; font-weight: 600; }
+  .signal a { color: #0969da; text-decoration: none;
+              border-bottom: 1px dotted #b6bac1; }
+  .signal a:hover { color: #0550ae; border-bottom-color: #0969da; }
+  .cal { background: #fff; border-left: 4px solid #1f2328;
+         padding: 12px 18px; margin: 10px 0; }
+  .cal .lbl { color: #6e7781; font-weight: 600; font-size: 13px;
+              display: block; margin-bottom: 6px; }
+  .cal ul { margin: 0; padding-left: 20px; }
+  .cal li { margin: 5px 0; font-size: 13px; }
+
+  .footer { color: #6e7781; font-size: 12px; text-align: center;
+            margin-top: 40px; padding-top: 16px; border-top: 1px solid #d0d7de; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>大宗原材料行情简报</h1>
+  <div class="meta">
+    <span class="ed">晚报 · 2026年12月14日（周一）</span>
+    <span>覆盖品类：12项</span>
+    <span>基于 12月11日日盘收盘与夜盘＋12月12日外盘收盘＋周末（12-12/13）及12月14日早间公开信息</span>
+  </div>
+  <div class="verify">
+    <strong>数据时效核验：</strong>本次触发为12月14日07:54（日盘开盘前），按既有先例如实标注：数据窗＝最近交易日12月11日日盘收盘与夜盘、12月12日凌晨外盘收盘、周末12-12/13及12月14日早间信息，<strong>非当日全天收盘复盘</strong>；所有行情标注实际数据日，夜盘与次日关注照常给出。<br>
+    剔除旧文：<a href="https://m.zgfeipin.cn/expo_10837_1/">中国废品回收网"12月14日36家纸厂调价"</a>页面更新时间虽为2026-12-14，正文却含"2016年12月15日起抚顺琥珀/辽宁兴东"字样，判为往年高考旧稿，废纸当日报价不予采信；<a href="https://www.futuofx.com/pages_43/972527024.html">富拓"高盛2027布油130美元"</a>正文称布油108美元、年内涨近80%，与现价83—85美元明显不符，剔除。<br>
+    口径并列：12月11日WTI结算并存<a href="https://news.qq.com/rain/a/20261214A04EUX00">77.20美元（-5.75%、周-7.16%）</a>与<a href="https://xnews.jin10.com/details/237491">76.36美元（-5.2%）</a>、布油84.77与83.53美元，因合约月份与连续合约口径不同，不视为矛盾；环氧树脂无12-14日评，采用<a href="https://mp.weixin.qq.com/s?__biz=MzIwNjM3MTg4MQ==&mid=2247547427&idx=1&sn=bce9e80e1c716c74b8f9f421cc59eca1">12-13《环氧评论》对12-14的预判</a>（数据期12-11）。<br>
+    <strong>方向修正：</strong>原油由12-13"地缘溢价退潮＋过剩叙事主导"修正为"和平预期未落地、需求与美元主导的低位震荡"——<a href="https://news.fx678.com/202612121943192465.shtml">12-14亚市WTI在77.25美元附近</a>，<a href="https://news.qq.com/rain/a/20261214A04EUX00">IEA将2027年过剩预期由380万下调至250万桶/日</a>，但<a href="https://news.fx678.com/202612121943192465.shtml">富查伊拉锚地遇袭未推动反弹</a>。
+  </div>
+</div>
+
+<h2>一、全天总览</h2>
+<div class="overview">
+<p>能化系：12月11日<a href="https://finance.ifeng.com/c/8yluOgqoEOE">SC主力收569.2元（-3.64%）</a>、<a href="https://www.nbd.com.cn/articles/2026-12-12/4676826.html">夜盘再跌4.36%至559.8元</a>；WTI结算并列<a href="https://news.qq.com/rain/a/20261214A04EUX00">77.20美元（-5.75%、周-7.16%）</a>与<a href="https://xnews.jin10.com/details/237491">76.36美元（-5.2%）</a>，布油84.77/83.53美元。<a href="https://news.fx678.com/202612121943192465.shtml">12-14亚市WTI在77.25美元附近</a>；IEA把2027年过剩由380万下调至250万桶/日，需求担忧与美元走强接棒地缘主导定价。</p>
+<p>煤焦钢系：<a href="https://finance.eastmoney.com/a/202612143954430064.html">12月14日钢银电商数据显示，当周全国钢材总库存750.75万吨、周降2.45%</a>，其中<a href="https://finance.eastmoney.com/a/202612143954430064.html">热卷200.32万吨、周降4.02%，冷轧涂镀122.40万吨、周降2.31%</a>。<a href="https://www.custeel.com/reform/view.mv?articleID=8514422">中联钢12-14日报</a>：上海热卷3160元、周跌70元，乐从3190元、周跌60元。<a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">秦港Q5500报1014元、周涨2元</a>，北港库存周降118.33万吨而日耗周降9.8万吨。</p>
+<p>涂料链及纸：<a href="https://news.qq.com/rain/a/20261213A08P8J00">龙佰等企业12月15日起国内上调1000元/吨的涨价函进入执行前夜</a>，<a href="https://news.qq.com/rain/a/20261213A08P8J00">年内已七轮、累计提价6200元/吨</a>，<a href="https://list1.m.mysteel.com/zhishi/tbf2026njg.html">金红石型仍在11800—13500元低位</a>。<a href="https://www.mysteel.com/hot/1602440.html">环氧树脂12月11日E-51报13600—13900元、双酚A 9050元（-50）</a>；瓦楞原纸2748元、废纸1632元为12月11日数据，12月14日无可核实的当日废纸报价。</p>
+</div>
+
+<h2>二、12品类快讯</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>品类</th><th>当日变动（数据日12-11及以前）</th><th>后市预测（依据当日/前一日信息）</th><th>趋势</th><th>关注点/风险</th></tr>
+</thead>
+<tbody>
+<tr>
+    <td class="cat">1. 原油</td>
+    <td><a href="https://finance.ifeng.com/c/8yluOgqoEOE">SC 569.2元（-3.64%）、夜盘559.8元</a>；<a href="https://news.qq.com/rain/a/20261214A04EUX00">WTI 77.20美元（-5.75%）</a></td>
+    <td><a href="https://news.fx678.com/202612121943192465.shtml">汇通12-14：和平可能性已被消化、需求担忧施压</a>。自主：①IEA过剩降至250万桶②美元走强③遇袭未托价，低位震荡</td>
+    <td class="trend-down">↓ 低位震荡</td>
+    <td class="none">—</td>
+</tr>
+<tr>
+    <td class="cat">2. 沥青</td>
+    <td><a href="https://oil.oilchem.net/oil/asphalt.shtml">隆众12-11：开工25.0%（-0.2pct）、厂库37万吨（+8.2%）</a></td>
+    <td><a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/850505460240/index.phtml">研报：短期震荡偏空、中期谨慎偏空</a>。自主：出货降24.2%、雨雪阻工，补跌延续</td>
+    <td class="trend-down">↓ 偏弱</td>
+    <td>厂库累积与跨区货源南下；冬储合同节奏</td>
+</tr>
+<tr>
+    <td class="cat">3. 动力煤</td>
+    <td><a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">秦港Q5500 1014元（周+2）、北港库存周降118.33万吨</a></td>
+    <td><a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">同花顺12-14：进口缩量、发运成本托底</a>。自主：日耗降9.8万吨，挺价受成交跟进约束</td>
+    <td class="trend-flat">→ 僵持偏强</td>
+    <td>寒潮日耗兑现度；到港量与长协挤占</td>
+</tr>
+<tr>
+    <td class="cat">4. 脱硫石膏</td>
+    <td><a href="https://m.yfbzb.com/inviteBid/detail/20261210_656223604.html">怀安3.15万吨12-14竞价（-53元/吨起）</a>；<a href="http://zb.fygroup.com/home/tradeDetail?nid=8004&pid=5588&type=1">中星1.4万吨限价65元/吨</a></td>
+    <td><a href="https://www.100njz.com/a/26120810/75FAC7B73C498662.html">百年建筑网：补贴利用限省内终端、全链路溯源</a>。自主：年度合同集中签订、正负价并存</td>
+    <td class="trend-flat">→ 分化</td>
+    <td>12-14竞价成交价；跨省备案与流向证明</td>
+</tr>
+<tr>
+    <td class="cat">5. 护面纸/瓦楞纸</td>
+    <td><a href="https://mp.weixin.qq.com/s?__biz=MzkzNDI5Nzc5NA==&mid=2247489717&idx=2&sn=8882cdcd34ea4596159b3d42d65b4658">瓦楞原纸2748元、废纸1632元（12-11）</a></td>
+    <td><a href="http://www.zqrb.cn/finance/hangyedongtai/2026-12-12/A1797047509863.html">证券日报12-12：喊涨属止跌非需求扩张</a>。自主：当日无有效新报价，函件兑现待验</td>
+    <td class="trend-flat">→ 企稳待验</td>
+    <td class="none">—</td>
+</tr>
+<tr>
+    <td class="cat">6. 热轧板卷</td>
+    <td><a href="https://finance.eastmoney.com/a/202612143954430064.html">钢银12-14：热卷库存200.32万吨（周-4.02%）</a>；<a href="https://www.custeel.com/reform/view.mv?articleID=8514422">上海3160元（周-70）</a></td>
+    <td><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">中联钢12-14：盘面偏弱拖累现货</a>。自主：<a href="https://rezha.mysteel.com/">产量307.99万吨（+12.92）</a>，去库与增产并存</td>
+    <td class="trend-down">↓ 偏弱</td>
+    <td>钢厂复产节奏；焦炭坚挺与终端订单</td>
+</tr>
+<tr>
+    <td class="cat">7. SBS</td>
+    <td><a href="https://mp.weixin.qq.com/s?__biz=Mzg3NDg4NzQ3MQ==&mid=2247487273&idx=1&sn=7d241c1c5677dd52297a10a8eeb3af04">丁二烯14900元（+400）、SBS 15300元（+100）</a>（数据期12-11）</td>
+    <td><a href="https://field.10jqka.com.cn/20261213/c682823569.shtml">同花顺12-13：丁二烯现货周涨4.81%</a>。自主：成本强于需求，油胶跟涨幅度有限</td>
+    <td class="trend-up">↑ 偏强</td>
+    <td>丁二烯高位持续性；中石化挂牌与道改接货</td>
+</tr>
+<tr>
+    <td class="cat">8. 钛白粉</td>
+    <td><a href="https://list1.m.mysteel.com/zhishi/tbf2026njg.html">金红石型11800—13500元弱稳</a>；<a href="https://news.qq.com/rain/a/20261213A08P8J00">龙佰12-15起国内+1000元</a></td>
+    <td><a href="https://www.cnstock.com/commonDetail/841992">上证报12-13：实涨300—500元更现实</a>。自主：需求底色偏弱，兑现看一周出货</td>
+    <td class="trend-up">↑ 挺价</td>
+    <td>12-15涨函落地率；钛精矿与出口反倾销</td>
+</tr>
+<tr>
+    <td class="cat">9. 乳液</td>
+    <td><a href="https://www.mysteel.com/hot/1600872.html">丁酯8500元、苯丙乳液5800元、纯丙7200元（12-11）</a></td>
+    <td><a href="https://www.mysteel.com/hot/1600872.html">隆众12-11：丁酯8450—8550元、周跌2.3%</a>。自主：原料偏弱，乳液整理延续</td>
+    <td class="trend-flat">→ 整理</td>
+    <td>万华丙烯酸及酯报价；苯丙实单跟进</td>
+</tr>
+<tr>
+    <td class="cat">10. 环氧树脂</td>
+    <td><a href="https://www.mysteel.com/hot/1602440.html">E-51 13600—13900元、双酚A 9050元（-50）（12-11）</a></td>
+    <td><a href="https://mp.weixin.qq.com/s?__biz=MzIwNjM3MTg4MQ==&mid=2247547427&idx=1&sn=bce9e80e1c716c74b8f9f421cc59eca1">环氧评论12-13预判12-14稳中偏弱</a>。自主：开工48%低位、淡季刚需，重心小幅承压</td>
+    <td class="trend-flat">→ 盘整偏弱</td>
+    <td>双酚A装置；ECH报盘与淡季订单</td>
+</tr>
+<tr>
+    <td class="cat">11. 金属包装（冷轧板卷）</td>
+    <td><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">中联钢12-14：上海鞍钢1.0冷卷3550元（周-40）</a></td>
+    <td><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">中联钢12-14：焦炭坚挺、冷轧偏弱</a>。自主：<a href="https://finance.eastmoney.com/a/202612143954430064.html">冷轧涂镀库存周降2.31%</a>，需求平淡</td>
+    <td class="trend-down">↓ 弱稳</td>
+    <td>钢厂订货价；冷热价差400元与包装订单</td>
+</tr>
+<tr>
+    <td class="cat">12. 塑料包装（PP·华南·K8003）</td>
+    <td><a href="https://qihuo.jin10.com/articleDetail.html?comments=all&id=237440">12-11夜盘聚丙烯月均跌超4%</a>；<a href="https://www.100ppi.com/news/detail-20261211-6620048.html">PP拉丝基准10116.67元（12-11）</a></td>
+    <td><a href="https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvpsp3087955.shtml">德富周评12-12：嵌段共聚注塑10800—12300元</a>。自主：油价下滑，现货偏弱整理</td>
+    <td class="trend-flat">→ 偏弱</td>
+    <td>华南K8003出厂定价；共聚排产与新增产能</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>三、今日重点</h2>
+<div class="focus-item">
+  <h3>1. 原油：定价主线由地缘切向基本面，结算双口径并列</h3>
+  <p>上期判断"地缘溢价退潮＋过剩叙事主导"。<a href="https://news.fx678.com/202612121943192465.shtml">汇通财经12-14早间</a>称WTI在77.25美元附近，<a href="https://xnews.jin10.com/details/237491">金十</a>与<a href="https://news.qq.com/rain/a/20261214A04EUX00">华尔街见闻</a>结算价并列76.36/77.20美元，因合约月份不同。<a href="https://news.qq.com/rain/a/20261214A04EUX00">IEA把2027年过剩由380万下调至250万桶/日</a>，但<a href="https://news.fx678.com/202612121943192465.shtml">富查伊拉锚地遇袭未托价</a>，修正为"需求与美元主导的低位震荡"。</p>
+</div>
+<div class="focus-item">
+  <h3>2. 脱硫石膏：三场年度竞价集中落地，正负价同日并存</h3>
+  <p><a href="https://m.yfbzb.com/inviteBid/detail/20261210_656223604.html">怀安热电3.15万吨以-53元/吨对外利用、12时截止</a>；<a href="http://zb.fygroup.com/home/tradeDetail?nid=8004&pid=5588&type=1">中星能源1.4万吨限价65元/吨、14:15开标</a>；<a href="https://m.ccement.com/xm/bcon-696866611746984.html">皖能铜陵10万吨09:00响应截止</a>。负价处置与正价销售并存，<a href="https://www.100njz.com/a/26120810/75FAC7B73C498662.html">终端流向证明</a>成普遍门槛。</p>
+</div>
+<div class="focus-item">
+  <h3>3. 热轧板卷：库存加速去化与现货周跌同步</h3>
+  <p><a href="https://finance.eastmoney.com/a/202612143954430064.html">新华财经12-14引钢银电商</a>：当周钢材总库存750.75万吨、周降2.45%，热卷周降4.02%、冷轧涂镀周降2.31%。<a href="https://www.custeel.com/reform/view.mv?articleID=8514422">中联钢同日</a>显示上海热卷周跌70元、鞍钢冷卷周跌40元。<a href="https://rezha.mysteel.com/">Mysteel周产量增12.92万吨</a>，去库与复产并存，需求成色待验证。</p>
+</div>
+
+<h2>四、信号判定</h2>
+<p class="sig-intro">数据截至12月11日日盘收盘与夜盘、12月12日外盘收盘、周末及12月14日早间公开信息；仅提示市场风险，不构成采购操作指令。</p>
+
+<div class="signal">
+  <div class="sig-head"><span class="sig-tag tag-wait">信号待确认</span>原油：和平预期与油价下跌的错位</div>
+  <p><span class="lbl">依据：</span><a href="https://news.qq.com/rain/a/20261214A04EUX00">WTI 1月结算77.20美元（-5.75%、周-7.16%）、布油84.77美元（-6.00%、周-7.49%）</a>；<a href="https://news.fx678.com/202612121943192465.shtml">IEA将2027年过剩由380万下调至250万桶/日，但美原油周跌7.37%</a>；<a href="https://news.fx678.com/202612121943192465.shtml">富查伊拉锚地四艘船遇袭后油轮撤离，油价未反弹</a>。</p>
+  <p><span class="lbl">含义：</span>过剩预期下调未转化为价格支撑，风险仍偏需求端；观察12月24日成品油调价窗口与EIA周库存。</p>
+</div>
+
+<div class="signal">
+  <div class="sig-head"><span class="sig-tag tag-wait">信号待确认</span>动力煤：港口去库与日耗回落背离</div>
+  <p><span class="lbl">依据：</span><a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">北港库存周降118.33万吨、秦港Q5500周涨2元至1014元</a>；<a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">电厂日耗189.2万吨周降9.8万吨、可用天数18.6天</a>；<a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">印尼2026年产量配额6亿吨、较去年实际7.9亿吨缩减24%</a>。</p>
+  <p><span class="lbl">含义：</span>去库由长协装船与进口收缩共同驱动，价格上移依赖日耗兑现；观察寒潮落地幅度与港口到港量。</p>
+</div>
+
+<div class="signal">
+  <div class="sig-head"><span class="sig-tag tag-wait">信号待确认</span>热轧板卷：库存去化与现货下跌并行</div>
+  <p><span class="lbl">依据：</span><a href="https://finance.eastmoney.com/a/202612143954430064.html">热卷库存200.32万吨、周降8.39万吨（-4.02%）</a>；<a href="https://www.custeel.com/reform/view.mv?articleID=8514422">上海热卷3160元周跌70元、乐从3190元周跌60元</a>；<a href="https://rezha.mysteel.com/">周产量307.99万吨、增加12.92万吨，产能利用率78.68%（+3.3）</a>。</p>
+  <p><span class="lbl">含义：</span>去库更多来自钢厂与贸易环节，终端尚未接力；观察产量回升速度与后续订单跟进。</p>
+</div>
+
+<div class="signal">
+  <div class="sig-head"><span class="sig-tag tag-wait">信号待确认</span>SBS：丁二烯跳涨与成品跟涨的传导差</div>
+  <p><span class="lbl">依据：</span><a href="https://mp.weixin.qq.com/s?__biz=Mzg3NDg4NzQ3MQ==&mid=2247487273&idx=1&sn=7d241c1c5677dd52297a10a8eeb3af04">丁二烯14900元（+400、+2.76%）、SBS 15300元（+100、+0.66%）、苯乙烯9650元（+60）</a>；<a href="https://field.10jqka.com.cn/20261213/c682823569.shtml">丁二烯现货周涨4.81%至14883元</a>（数据期12-11）。</p>
+  <p><span class="lbl">含义：</span>成本涨幅未等量传导至成品，加工价差压缩风险上升；观察中石化挂牌与道改料接货节奏。</p>
+</div>
+
+<div class="cal">
+  <span class="lbl">近期确定时点</span>
+  <ul>
+    <li><strong>12月14日09:00—12:00</strong>：<a href="https://m.yfbzb.com/inviteBid/detail/20261210_656223604.html">国能怀安热电3.15万吨脱硫石膏竞价</a>（-53元/吨起）。</li>
+    <li><strong>12月14日14:15</strong>：<a href="http://zb.fygroup.com/home/tradeDetail?nid=8004&pid=5588&type=1">中星能源2027年一季度1.4万吨石膏处置开标</a>（限价65元/吨）。</li>
+    <li><strong>12月14日09:00</strong>：<a href="https://m.ccement.com/xm/bcon-696866611746984.html">皖能铜陵发电2027年度10万吨脱硫石膏项目</a>响应截止。</li>
+    <li><strong>12月15日</strong>：<a href="https://news.qq.com/rain/a/20261213A08P8J00">龙佰集团钛白粉国内上调1000元/吨、海外150美元/吨执行日</a>。</li>
+    <li><strong>12月16日10时</strong>：<a href="https://www.zbytb.com/s-zb-72327348.html">张家港沙洲电力第14批次粉煤灰、石膏、炉渣竞价报名截止</a>。</li>
+    <li><strong>12月21日09:30</strong>：<a href="https://ggzy.zj.gov.cn/jyxxgk/002011/002011001/20261211/1e49d44b-7055-4d42-8bcc-15b98c9819f9.html">浙能滨海环能2027年度石膏1万吨报价截止</a>。</li>
+    <li><strong>12月24日</strong>：<a href="https://mp.weixin.qq.com/s?__biz=MzkzMTY4ODMyNg==&mid=2247485582&idx=1&sn=f11dbee91f84362d6c4d361d6cc35aa9">国内成品油调价窗口</a>（公众号预计下调约290元/吨）。</li>
+  </ul>
+</div>
+
+<h2>五、后市关注点</h2>
+<div class="advice">
+<ul>
+  <li><strong>原油</strong>：布油80美元关口；需求预期与美元节奏；EIA库存（<a href="https://news.fx678.com/202612121943192465.shtml">汇通财经</a>）。</li>
+  <li><strong>沥青</strong>：厂库累积与出货量；冬储合同释放节奏（<a href="https://oil.oilchem.net/oil/asphalt.shtml">隆众</a>）。</li>
+  <li><strong>动力煤</strong>：寒潮日耗兑现与进口配额执行；到港量变化（<a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">同花顺</a>）。</li>
+  <li><strong>脱硫石膏</strong>：12-14竞价成交价格；年度合同与跨省备案（<a href="https://www.100njz.com/a/26120810/75FAC7B73C498662.html">百年建筑网</a>）。</li>
+  <li><strong>热轧板卷</strong>：产量回升与库存去化持续性；焦炭价格（<a href="https://www.custeel.com/reform/view.mv?articleID=8514422">中联钢</a>）。</li>
+  <li><strong>SBS</strong>：丁二烯高位持续性；挂牌价与道改接货（<a href="https://field.10jqka.com.cn/20261213/c682823569.shtml">同花顺</a>）。</li>
+  <li><strong>钛白粉</strong>：12-15涨函实际落地率；下游接货意愿（<a href="https://www.cnstock.com/commonDetail/841992">上证报</a>）。</li>
+  <li><strong>乳液</strong>：万华报价与丁酯低位整理；苯丙实单（<a href="https://www.mysteel.com/hot/1600872.html">隆众</a>）。</li>
+  <li><strong>环氧树脂</strong>：双酚A与ECH报盘；淡季订单兑现（<a href="https://www.mysteel.com/hot/1602440.html">Mysteel</a>）。</li>
+  <li><strong>金属包装</strong>：冷轧库存去化与钢厂订货价；包装订单（<a href="https://finance.eastmoney.com/a/202612143954430064.html">新华财经</a>）。</li>
+  <li><strong>塑料包装（PP·华南·K8003）</strong>：华南出厂定价与共聚排产；新增产能（<a href="https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvpsp3087955.shtml">德富周评</a>）。</li>
+</ul>
+<p style="color:#6e7781;font-size:12px;margin:8px 0 0;">本部分基于上述分品类信息源整理，仅提示市场风险，不构成采购操作指令。</p>
+</div>
+
+<h2>六、各品类近期最重要新闻</h2>
+<p class="sig-intro">每条标注标题 + 发布/转载机构 + 实际数据期；发布日与数据日不一致时以注明为准。</p>
+
+<details class="news-list">
+  <summary>1. 原油 <span class="cnt">（9条）</span></summary>
+<ul>
+    <li><a href="https://news.qq.com/rain/a/20261214A04EUX00">华尔街见闻早餐12-14：WTI 1月收77.20美元（-5.75%、周-7.16%）、布伦特2月84.77美元（-6.00%、周-7.49%）；IEA下调2027供应预期</a><span class="note">· 华尔街见闻（腾讯新闻） · 12月14日发布（数据期12月11日收盘）</span></li>
+    <li><a href="https://xnews.jin10.com/details/237491">金十全球财经早餐12-14：WTI最终收跌5.2%报76.36美元、布油收跌5.68%报83.53美元，连续第二周下跌</a><span class="note">· 金十数据 · 12月14日发布</span></li>
+    <li><a href="https://news.fx678.com/202612121943192465.shtml">汇通财经12-14 07:25：盘中WTI低见75.68美元、布油83.73美元，美油周跌7.37%、布油周跌7.6%；亚市WTI在77.25附近</a><span class="note">· 汇通财经 · 12月14日发布</span></li>
+    <li><a href="https://qihuo.jin10.com/articleDetail.html?comments=all&id=237440">金十期货早餐12-14：美油主力收跌6.06%报76.95美元、周跌7.46%；布油主力跌6.29%报84.51美元、周跌7.77%</a><span class="note">· 金十期货 · 12月14日发布</span></li>
+    <li><a href="https://mp.weixin.qq.com/s?__biz=MzkzMTY4ODMyNg==&mid=2247485582&idx=1&sn=f11dbee91f84362d6c4d361d6cc35aa9">国际原油早报：成品油调价窗口12月24日开启，当前预计下调约290元/吨；CFTC非商业净空头24903手</a><span class="note">· 国际原油早报（公众号） · 12月14日发布</span></li>
+    <li><a href="https://news.fx678.com/202612121943192465.shtml">阿曼湾富查伊拉锚地遇袭，航运界讨论改用苏哈尔港或印度近海过驳；美英召开航运安全会议</a><span class="note">· 汇通财经 · 12月14日发布（数据期为上周）</span></li>
+    <li><a href="https://finance.ifeng.com/c/8yluOgqoEOE">12月11日SC主力收569.2元跌3.64%；美众议院限伊动武决议、以色列换总理削弱地缘溢价</a><span class="note">· 凤凰网财经 · 12月11日发布</span></li>
+    <li><a href="https://www.nbd.com.cn/articles/2026-12-12/4676826.html">国内商品期货夜盘：原油主力合约下跌4.36%报559.8元/桶</a><span class="note">· 每日经济新闻 · 12月12日发布（数据期12月11日夜盘）</span></li>
+    <li><a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/850483470850/index.phtml">中泰期货周度思考第324期：EIA商业库存增236.1万桶至4.25亿桶、SPR降至2.67亿桶</a><span class="note">· 中泰期货（肖海明） · 12月13日发布</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>2. 沥青 <span class="cnt">（6条）</span></summary>
+<ul>
+    <li><a href="https://oil.oilchem.net/oil/asphalt.shtml">隆众12-11：品牌资源竞争加剧、现货承压；综合开工25.0%（-0.2pct）、周产量40.3万吨</a><span class="note">· 隆众资讯 · 12月11日发布</span></li>
+    <li><a href="https://oil.oilchem.net/oil/asphalt.shtml">隆众：54家样本出货24.1万吨、环比降7.7万吨（-24.2%）；厂库37.0万吨环比增8.2%</a><span class="note">· 隆众资讯 · 12月11日发布</span></li>
+    <li><a href="https://oil.oilchem.net/oil/asphalt.shtml">隆众预计下周产能利用率降至23.1%，短期现货维持偏弱运行</a><span class="note">· 隆众资讯 · 12月11日发布</span></li>
+    <li><a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/850505460240/index.phtml">石油沥青周报：BU主力周跌4.28%；92家炼厂利用率25%，山东货源南下缓解北方压力</a><span class="note">· 新浪财经研报 · 12月发布（数据期12月4—10日）</span></li>
+    <li><a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/850505460240/index.phtml">截至12月10日厂库37万吨较12月7日增2.6万吨、社库27.0万吨增0.3万吨，基差大幅收敛</a><span class="note">· 新浪财经研报（引隆众） · 数据期12月10日</span></li>
+    <li><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">中联钢12-14日报：唐山一级焦2135元、青岛港PB粉651元，成本支撑偏弱</a><span class="note">· 中国联合钢铁网 · 12月14日发布（数据期12月10—11日）</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>3. 动力煤 <span class="cnt">（6条）</span></summary>
+<ul>
+    <li><a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">同花顺12-14：秦港Q5500报1014元周涨2元，北港日均库存周降118.33万吨，日耗降、可用天数升</a><span class="note">· 同花顺 · 12月14日发布（数据期12月11日周度）</span></li>
+    <li><a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">印尼2026年产量配额6亿吨、较去年实际7.9亿吨缩减24%；进口采购减少转向内贸</a><span class="note">· 同花顺 · 12月14日发布</span></li>
+    <li><a href="https://m.10jqka.com.cn/20261214/c682825434.shtml">广州港日均库存207.5万吨、周降5.82万吨、同比降43.52万吨；发运成本抬升港口报价下限</a><span class="note">· 同花顺 · 12月14日发布</span></li>
+    <li><a href="https://www.mysteel.com/hot/1029303.html">Mysteel 12-11：北港动力煤稳中有涨，大秦线发运阶段性下滑，库存持续去化，成交一般</a><span class="note">· Mysteel · 12月11日发布</span></li>
+    <li><a href="https://mp.weixin.qq.com/s?__biz=MzYzMTI1OTAyMQ==&mid=2247489770&idx=1&sn=840b741836d44e1e403e76d995c01c15">北方港口指数12-11：CCI5500 1028元（+4）、CCTD5500 1026元（+4）</a><span class="note">· 煤炭数据一点通（公众号） · 12月12日发布（数据期12月11日）</span></li>
+    <li><a href="https://www.mysteel.com/hot/1029303.html">环渤海八港库存2317万吨、日环比减33万吨；贸易商挺价与出货并存，下游刚需补库</a><span class="note">· Mysteel · 12月11日发布</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>4. 脱硫石膏 <span class="cnt">（18条）</span></summary>
+<ul>
+    <li><a href="https://m.yfbzb.com/inviteBid/detail/20261210_656223604.html">国能怀安热电3.15万吨2027年资源化利用：12月14日9—12时竞价、-53元/吨起</a><span class="note">· 乙方宝（国能e电） · 12月10日发布</span></li>
+    <li><a href="http://zb.fygroup.com/home/tradeDetail?nid=8004&pid=5588&type=1">中星能源2027年一季度1.4万吨石膏处置：限价65元/吨、12月14日14:15开标</a><span class="note">· 方圆集团采购平台 · 12月8日发布</span></li>
+    <li><a href="https://m.ccement.com/xm/bcon-696866611746984.html">皖能铜陵发电2027年度脱硫石膏综合利用（二次）：约10万吨、12月14日09:00开标</a><span class="note">· 中国水泥网招标 · 12月9日发布</span></li>
+    <li><a href="https://m.yfbzb.com/inviteBid/detail/20261210_656226765.html">国能惠州热电2027年一季度1.2万吨石膏竞价：12月12日9—12时、保证金5万元</a><span class="note">· 乙方宝（国能e电） · 12月10日发布</span></li>
+    <li><a href="https://hb.zhiliaobiaoxun.com/article/123003498">河北建投沙河发电粉煤灰、炉渣、脱硫石膏处置中标候选人：石膏处置费18元/吨，公示至12月14日</a><span class="note">· 河北招标讯 · 12月10日发布</span></li>
+    <li><a href="https://www.chnenergybidding.com.cn/bidweb/001/001005/001005003/20261210/6becd9f434d64f389a894bf61abd0072.html">国能岳阳发电2027年度石膏处置中标候选人：曲靖方园270万元、湖南福镕246万元</a><span class="note">· 国家能源集团招标网 · 12月10日发布</span></li>
+    <li><a href="https://www.china0001.com.cn/biddingdetail/index/6f1811a9bbea475ab36ddc307c3b2beb.html">兰州分公司2027年脱硫石膏委托处置：预估4万吨、含税含运费、全密闭运输</a><span class="note">· 中策大数据 · 12月8日发布</span></li>
+    <li><a href="https://www.100njz.com/a/26120810/75FAC7B73C498662.html">三门天达台二电厂脱硫石膏补贴综合利用：0.6万吨、12月11日至2027年2月10日，仅限浙江终端</a><span class="note">· 百年建筑网 · 12月8日发布</span></li>
+    <li><a href="https://ggzy.zj.gov.cn/jyxxgk/002011/002011001/20261211/1e49d44b-7055-4d42-8bcc-15b98c9819f9.html">浙能滨海环能2027年度固废综合利用：标段三石膏1万吨、12月21日09:30报价截止</a><span class="note">· 浙江省公共资源交易 · 12月11日发布</span></li>
+    <li><a href="https://m.ccement.com/xm/bcon-696863165524632.html">中煤新集滁州发电12月脱硫石膏处置标段3询价：12月12日14时投标截止</a><span class="note">· 中国水泥网招标 · 12月9日发布</span></li>
+    <li><a href="https://www.zbytb.com/s-zb-72327348.html">张家港沙洲电力第14批次发电副产品竞价：石膏5000吨、报名12月11—16日</a><span class="note">· 招标云通 · 12月10日发布</span></li>
+    <li><a href="https://m.ccement.com/xm/bcon-696896117784763.html">石家庄区域邢台、临城分公司运输裕华电厂湿粉煤灰、炉渣、脱硫石膏竞价结果公告</a><span class="note">· 中国水泥网招标 · 12月11日发布</span></li>
+    <li><a href="https://www.ejy365.com/purchase/477160">2027年度脱硫石膏处置服务：煅烧、焙烧车间库存清理、最低价成交，12月11日截止</a><span class="note">· e交易 · 12月9日发布</span></li>
+    <li><a href="https://www.xjhgpt.com/bids/show.php?itemid=585">湖北能源襄阳宜城发电1年脱硫石膏委托利用中标：荆门青松物流384万元</a><span class="note">· 机电产品招投标平台 · 12月7日发布</span></li>
+    <li><a href="https://szecp.com.cn/first_zbgg1/2026-10-30/3073586.html">华润电力云浮2027年脱硫石膏综合利用中标：湖南和彬谦217万元、罗定绿境223.2万元</a><span class="note">· 华润守正 · 12月8日发布</span></li>
+    <li><a href="https://www.100njz.com/a/26120716/6E71F123D86967EC.html">舟山天达2027年1—2月省外脱硫石膏补贴综合利用：须全链路资料与跨省备案</a><span class="note">· 百年建筑网 · 12月7日发布</span></li>
+    <li><a href="https://caigou.91jinshu.com/zhaobiao709113.html">华润云浮脱硫石膏中标结果公示：两标段合计约440万元</a><span class="note">· 91金属采购 · 12月8日发布</span></li>
+    <li><a href="https://www.100njz.com/a/26120810/C8596CC7844E9086.html">三门天达台二电厂补贴利用资格条款：需建材经营范围、环评明确固废用量</a><span class="note">· 百年建筑网 · 12月8日发布</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>5. 护面纸/瓦楞纸 <span class="cnt">（5条）</span></summary>
+<ul>
+    <li><a href="http://www.zqrb.cn/finance/hangyedongtai/2026-12-12/A1797047509863.html">证券日报12-12：卓创监测11月AA级瓦楞120克均价2876元（环比-6.23%、同比-9.27%）</a><span class="note">· 证券日报 · 12月12日发布（数据期11月）</span></li>
+    <li><a href="http://www.zqrb.cn/finance/hangyedongtai/2026-12-12/A1797047509863.html">11月底瓦楞企业库存环比增16.39%、同比增184.56%；11月废黄板纸均价环比跌8.88%</a><span class="note">· 证券日报（引卓创） · 数据期11月</span></li>
+    <li><a href="https://mp.weixin.qq.com/s?__biz=MzkzNDI5Nzc5NA==&mid=2247489717&idx=2&sn=8882cdcd34ea4596159b3d42d65b4658">纸价七点半：12月11日规模纸企部分基地上调箱板50元；瓦楞原纸2748元、废纸1632元</a><span class="note">· 纸价七点半（公众号） · 12月12日发布（数据期12月11日）</span></li>
+    <li><a href="https://www.100ppi.com/news/detail-20261211-6620159.html">生意社：玖龙重庆12月11日起江龙牛卡、瓦楞上调50元，12月14日起地龙系列上调</a><span class="note">· 生意社 · 12月11日发布</span></li>
+    <li><a href="https://www.mysteel.com/hot/1662244.html">隆众：玖龙东莞12月12日起玖瓦100g以上上调50元、12月16日起再生地瓦上调50元</a><span class="note">· 隆众资讯（Mysteel转载） · 12月11日发布</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>6. 热轧板卷 <span class="cnt">（6条）</span></summary>
+<ul>
+    <li><a href="https://finance.eastmoney.com/a/202612143954430064.html">新华财经12-14：钢银电商全国城市钢材总库存750.75万吨、周降18.83万吨（-2.45%）</a><span class="note">· 新华财经 · 12月14日发布（数据期12月14日当周）</span></li>
+    <li><a href="https://finance.eastmoney.com/a/202612143954430064.html">热卷库存200.32万吨、周降8.39万吨（-4.02%）；冷轧涂镀122.40万吨、周降2.90万吨</a><span class="note">· 新华财经（钢银电商） · 12月14日发布</span></li>
+    <li><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">中联钢12-14日报：上海3160元周跌70、乐从3190元周跌60、天津3070元周跌60</a><span class="note">· 中国联合钢铁网 · 12月14日发布（数据期12月11日）</span></li>
+    <li><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">期货主力12月10日收3139元、较上周同期跌54元；唐山一级焦2135元</a><span class="note">· 中国联合钢铁网 · 12月14日发布</span></li>
+    <li><a href="https://rezha.mysteel.com/">Mysteel周度12-11：产能利用率78.68%（+3.3）、产量307.99万吨（+12.92）、社库313.1万吨（-8.06）</a><span class="note">· Mysteel · 12月11日发布</span></li>
+    <li><a href="https://www.mysteel.com/hot/1599377.html">Mysteel周报：终端疲软、贸易商降价出货，下周延续弱势</a><span class="note">· Mysteel · 12月11日发布（数据期12月4—11日）</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>7. SBS <span class="cnt">（6条）</span></summary>
+<ul>
+    <li><a href="https://mp.weixin.qq.com/s?__biz=Mzg3NDg4NzQ3MQ==&mid=2247487273&idx=1&sn=7d241c1c5677dd52297a10a8eeb3af04">化工原料涨跌榜：丁二烯14900元（+400、+2.76%）、SBS 15300元（+100）、苯乙烯9650元（+60）</a><span class="note">· 化工原料每日价格（公众号） · 12月14日发布（数据期12月11日）</span></li>
+    <li><a href="https://mp.weixin.qq.com/s?__biz=Mzg3NDg4NzQ3MQ==&mid=2247487273&idx=1&sn=7d241c1c5677dd52297a10a8eeb3af04">丁腈胶乳6000元（+5.26%）、顺丁胶17100元（+1.79%）、丁苯橡胶16100元（+1.26%）</a><span class="note">· 化工原料每日价格（公众号） · 12月14日发布</span></li>
+    <li><a href="https://field.10jqka.com.cn/20261213/c682823569.shtml">同花顺12-13：丁二烯现货14883.33元/吨、周涨4.81%；顺丁橡胶周涨3.85%</a><span class="note">· 同花顺 · 12月13日发布（数据期12月11日）</span></li>
+    <li><a href="https://www.mysteel.com/hot/1601882.html">Mysteel 12-11：华东纯苯现货7690—7810元下跌，中石化华东挂牌上调100元至7800元</a><span class="note">· Mysteel · 12月11日发布</span></li>
+    <li><a href="https://www.plasway.com/price-index/petroleumMonomer">普拉司单体价格12-12：丁二烯中石化武汉/天津14950元、纯苯中石化扬子7800元</a><span class="note">· 普拉司网 · 12月13日发布（数据期12月12日）</span></li>
+    <li><a href="https://www.mysteel.com/hot/1601882.html">隆众：苯乙烯成本正向引导与低库存托底，12月4—10日江苏现货9310—9560元</a><span class="note">· 隆众资讯（Mysteel转载） · 数据期12月4—10日</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>8. 钛白粉 <span class="cnt">（6条）</span></summary>
+<ul>
+    <li><a href="https://news.qq.com/rain/a/20261213A08P8J00">华夏时报12-13：龙佰等七轮宣涨累计6200元/吨、海外950美元；12月15日起国内+1000元</a><span class="note">· 华夏时报（腾讯新闻） · 12月13日发布</span></li>
+    <li><a href="https://news.qq.com/rain/a/20261213A08P8J00">卓创孙珊珊：函面涨幅与实价背离贯穿全年；2026年行业开工率多数时间维持70%上下</a><span class="note">· 华夏时报（引卓创） · 12月13日发布</span></li>
+    <li><a href="https://www.cnstock.com/commonDetail/841992">上证报12-13：隆众张鸣哲称千元函面难全额落地、实涨300—500元更现实，12月中下旬止跌企稳概率大</a><span class="note">· 上海证券报 · 12月13日发布</span></li>
+    <li><a href="https://www.cnstock.com/commonDetail/841992">Choice：12月9日金红石型1.23万元/吨处历史相对低位；4月底至6月底年内高点1.65万元</a><span class="note">· 上海证券报 · 12月13日发布（数据期12月9日）</span></li>
+    <li><a href="https://list1.mysteel.com/zhishi/taibaifenpifa.html">Mysteel：氯化法金红石山东13500—14500元、硫酸法金红石山东12800—14500元</a><span class="note">· Mysteel · 12月更新（数据期12月7日）</span></li>
+    <li><a href="https://list1.m.mysteel.com/zhishi/tbf2026njg.html">10月出口16.77万吨环比降4.65%、同比增14.52%；攀枝花46%钛精矿跌至890—960元</a><span class="note">· Mysteel · 12月更新（数据期10月出口）</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>9. 乳液 <span class="cnt">（6条）</span></summary>
+<ul>
+    <li><a href="https://www.mysteel.com/hot/1600872.html">Mysteel 12-11：丙烯酸丁酯华东收8500元持平，8450—8550元、周跌200元（-2.3%）</a><span class="note">· Mysteel（隆众） · 12月11日发布</span></li>
+    <li><a href="https://www.mysteel.com/hot/1600872.html">丙烯酸乳液12-11：华东苯丙5800元、纯丙7200元均持稳；苯乙烯9470—9650元均价涨180元</a><span class="note">· Mysteel（隆众） · 12月11日发布</span></li>
+    <li><a href="https://www.mysteel.com/hot/1643775.html">隆众12-11：万华化学华东丙烯酸8500元、丙烯酸丁酯10250元、甲酯9800元</a><span class="note">· 隆众资讯（Mysteel转载） · 12月11日发布</span></li>
+    <li><a href="https://www.mysteel.com/hot/1630262.html">丙烯酸华东7400元跌50；行业产能利用率69.48%（+1.37pct）、华东利润-345元</a><span class="note">· Mysteel · 12月11日发布</span></li>
+    <li><a href="https://www.mysteel.com/hot/1643775.html">山东宏信8万吨丙烯酸装置停车检修、8万吨丁酯装置维持停车，暂无报盘</a><span class="note">· 隆众资讯 · 12月11日发布</span></li>
+    <li><a href="https://www.mysteel.com/hot/1602364.html">胶带母卷12-11：华东50μ主流10400—10600元环比持平，工厂交付前期订单</a><span class="note">· Mysteel · 12月11日发布</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>10. 环氧树脂 <span class="cnt">（5条）</span></summary>
+<ul>
+    <li><a href="https://mp.weixin.qq.com/s?__biz=MzIwNjM3MTg4MQ==&mid=2247547427&idx=1&sn=bce9e80e1c716c74b8f9f421cc59eca1">《环氧评论》12-13预判12-14：市场弱势或稳中偏弱，价格重心或继续小幅承压</a><span class="note">· 环氧评论（公众号） · 12月13日发布（数据期12月11日）</span></li>
+    <li><a href="https://mp.weixin.qq.com/s?__biz=MzIwNjM3MTg4MQ==&mid=2247547427&idx=1&sn=bce9e80e1c716c74b8f9f421cc59eca1">截至12-11：华东E-51 13600—13800元、华南跌约100元；固体E-12 13200—13600元</a><span class="note">· 环氧评论（公众号） · 12月13日发布（数据期12月11日）</span></li>
+    <li><a href="https://mp.weixin.qq.com/s?__biz=MzIwNjM3MTg4MQ==&mid=2247547427&idx=1&sn=bce9e80e1c716c74b8f9f421cc59eca1">双酚A华东约9050元跌50、ECH 10150—10250元；行业产能利用率48%—49%偏低</a><span class="note">· 环氧评论（公众号） · 12月13日发布（数据期12月11日）</span></li>
+    <li><a href="https://www.mysteel.com/hot/1602440.html">Mysteel环氧树脂日评（20261211）：市场弱势下行，双酚A收9050元跌50元</a><span class="note">· Mysteel（隆众） · 12月11日发布</span></li>
+    <li><a href="https://www.100ppi.com/forecast/detail-20261211-211844.html">生意社环氧氯丙烷趋势：5日/10日均差持平、20日均差上行，震荡偏多整理</a><span class="note">· 生意社 · 12月11日发布（数据期12月10日）</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>11. 金属包装（冷轧板卷） <span class="cnt">（6条）</span></summary>
+<ul>
+    <li><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">中联钢12-14日报：重点城市冷轧日均3802元、周跌23元、月跌67元</a><span class="note">· 中国联合钢铁网 · 12月14日发布（数据期12月11日）</span></li>
+    <li><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">上海鞍钢1.0冷卷3550元周跌40、天津天铁3540元周跌30、乐从柳钢3570元周跌40</a><span class="note">· 中国联合钢铁网 · 12月14日发布</span></li>
+    <li><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">上海5.5普热卷3150元、冷热价差400元较上周扩大20元</a><span class="note">· 中国联合钢铁网 · 12月14日发布</span></li>
+    <li><a href="https://finance.eastmoney.com/a/202612143954430064.html">钢银电商12-14：冷轧涂镀库存122.40万吨、周降2.90万吨（-2.31%）</a><span class="note">· 新华财经 · 12月14日发布</span></li>
+    <li><a href="https://list1.mysteel.com/zhishi/lengyajiage.html">Mysteel 12-11：乐从冷轧3550元（-20）、上海3550元（-10）、天津新天钢3550元（-10）</a><span class="note">· Mysteel · 12月11日发布</span></li>
+    <li><a href="https://www.custeel.com/reform/view.mv?articleID=8514422">淡季钢厂减产、铁水回落，焦炭刚需萎缩但部分钢厂有冬储预期，焦炭价格持稳</a><span class="note">· 中国联合钢铁网 · 12月14日发布</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>12. 塑料包装（PP·华南·K8003） <span class="cnt">（5条）</span></summary>
+<ul>
+    <li><a href="https://qihuo.jin10.com/articleDetail.html?comments=all&id=237440">金十期货早餐12-14：周五夜盘聚丙烯月均跌超4%、聚乙烯月均跌超4%</a><span class="note">· 金十期货 · 12月14日发布（数据期12月11日夜盘）</span></li>
+    <li><a href="https://www.100ppi.com/news/detail-20261211-6620048.html">生意社12-11：PP（拉丝）基准价10116.67元/吨（日-0.65%），较月初涨6.68%</a><span class="note">· 生意社 · 12月11日发布</span></li>
+    <li><a href="https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvpsp3087955.shtml">德富周评12-12：嵌段共聚注塑10800—12300元/吨、拉丝9000—10500元，成交偏弱</a><span class="note">· 德富塑料网（新浪财经） · 12月12日发布（数据期12月7—11日）</span></li>
+    <li><a href="https://www.mysteel.com/hot/1620294.html">Mysteel PP周评（12.04-12.10）：供需双弱延续、行情涨后回落，商业库存63万吨</a><span class="note">· Mysteel · 12月发布（数据期12月4—10日）</span></li>
+    <li><a href="https://www.mysteel.com/hot/1620294.html">中石化注塑料出厂12-11：福建联合1100N 10500元、镇海M60ET 11000元</a><span class="note">· Mysteel · 12月11日发布</span></li>
+</ul>
+</details>
+
+<details class="news-list">
+  <summary>0. 原油长期展望（权威投行 / 媒体二次转载） <span class="cnt">（7条）</span></summary>
+<p class="news-note">本板块汇集权威投行与权威媒体（含二次转载）的最新长期油价预测；<strong>严格遵守发布日=今天或昨天铁律</strong>（本期发布日为12月13—14日），预测期可至2026/2027年；每条新闻下方附「本期核心结论」简评；已剔除发布日不符或价格水平明显失真的旧稿。</p>
+<ul>
+    <li><a href="https://www.21jingji.com/article/20261213/herald/7832b79ff26cd0043c98fe440f736f0d.html">摩根大通中国首席经济学家朱锋：2027年布伦特均价将从今年约91美元降至72美元，降幅约19美元</a>
+      <div class="note-summary">▸ 本期核心结论：72美元为本期投行预测中偏低一档，与当前83—85美元相比隐含明显下行空间；逻辑是2027年全球增长2.7%与供应宽松共振。</div>
+      <span class="note">摩根大通（朱锋，21世纪经济报道专访） · 12月13日发布</span></li>
+    <li><a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/850483470850/index.phtml">中泰期货汇总：摩根士丹利下调2027年一季度布油均价5美元至95美元、四季度降至75美元，预计过剩280万桶/日；巴克莱看88美元且风险偏上行；惠誉上调2027年至80美元</a>
+      <div class="note-summary">▸ 本期核心结论：大摩偏空、巴克莱偏多构成明显分歧，分歧点在于地缘与低库存能否对冲过剩；75—88美元区间反映下方缓冲与上行风险并存。</div>
+      <span class="note">摩根士丹利/巴克莱/惠誉（中泰期货周报汇总） · 12月13日发布</span></li>
+    <li><a href="https://cj.sina.com.cn/articles/view/4053300158/f19873be07201gqat?from=finance">看点资讯12-13：Rystad Energy称2027年潜在过剩最高500万桶/日、布油均价约80美元；高盛估年底78美元；IEA过剩250万桶/日</a>
+      <div class="note-summary">▸ 本期核心结论：过剩幅度预测落在250万—500万桶/日宽区间，说明供应恢复节奏假设差异大；OPEC+或在2027年3月前评估产能、6月定配额。</div>
+      <span class="note">Rystad Energy/高盛/IEA（新浪看点资讯） · 12月13日发布</span></li>
+    <li><a href="https://cj.sina.com.cn/articles/view/8390257171/1f4192a1307201dy5n?from=finance">新浪看点12-13：IEA预计2027年全球供应反弹560万桶/日至1.069亿桶、需求回升220万桶至1.044亿桶；高盛称未来一年380万桶/日新增管道产能</a>
+      <div class="note-summary">▸ 本期核心结论：供应恢复路径较需求增长更明确，ING监测区域流量已回到战前75%—80%，过剩兑现概率偏高但过程伴随地缘扰动。</div>
+      <span class="note">IEA/高盛/ING（新浪看点资讯） · 12月13日发布</span></li>
+    <li><a href="https://news.qq.com/rain/a/20261214A04EUX00">华尔街见闻12-14：IEA基准情景预计2027年全球石油供应超需250万桶/日（此前380万桶/日），2026年需求减少270万桶/日</a>
+      <div class="note-summary">▸ 本期核心结论：过剩预期下调源于袭击致供应恢复放慢，但绝对量仍是宽裕；当日油价仍跌逾5%，说明市场更关注短期需求与美元。</div>
+      <span class="note">IEA（华尔街见闻早餐，腾讯新闻转载） · 12月14日发布</span></li>
+    <li><a href="https://mp.weixin.qq.com/s?__biz=MzkzMTY4ODMyNg==&mid=2247485582&idx=1&sn=f11dbee91f84362d6c4d361d6cc35aa9">国际原油早报12-14：摩根士丹利看2027过剩280万桶/日、布油Q4降至75美元；三菱日联看布油88.75美元、WTI 83.75美元；ICIS看过剩200万桶/日</a>
+      <div class="note-summary">▸ 本期核心结论：三菱日联的88.75美元明显高于大摩Q4的75美元，分歧核心是海峡通航恢复速度；75—89美元构成本期机构预测主要区间。</div>
+      <span class="note">摩根士丹利/三菱日联/ICIS（国际原油早报公众号） · 12月14日发布</span></li>
+    <li><a href="https://news.fx678.com/202612121943192465.shtml">汇通财经12-14：Phillip Nova称市场消化的是"和平可能性而非和平已实现"；Price Futures Group称75美元似乎是价格区间下限</a>
+      <div class="note-summary">▸ 本期核心结论：机构把75美元视为短期下方参照，与投行2027年75—80美元中枢接近；若需求预期继续下修，该参照存在被测试的风险。</div>
+      <span class="note">Phillip Nova / Price Futures Group（汇通财经） · 12月14日发布</span></li>
+</ul>
+</details>
+
+<div class="footer">
+  <p>大宗原材料行情简报 · 2026-12-14 晚报 · 覆盖12品类 · 数据截至12月11日日盘收盘与夜盘、12月12日外盘收盘、周末及12月14日早间公开信息</p>
+  <p>本简报基于当日公开新闻信息源整理，已核验各条信息所涉数据周期，仅提示市场风险，不构成采购操作指令。</p>
+</div>
+
+</body>
+</html>
